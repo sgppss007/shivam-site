@@ -1,0 +1,6 @@
+[
+  { "id": "c1", "name": "Avery Johnson", "phone": "+1 202 555 0188", "avatar": "AJ" },
+  { "id": "c2", "name": "Maya Patel", "phone": "+1 415 555 0102", "avatar": "MP" },
+  { "id": "c3", "name": "Leo Smith", "phone": "+1 646 555 0137", "avatar": "LS" },
+  { "id": "c4", "name": "Nora Chen", "phone": "+1 312 555 0144", "avatar": "NC" }
+]
